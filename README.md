@@ -9,13 +9,16 @@ This repository contains my work for a [British Airways data science simulation 
 
 ## Project structure
 
+```text
+.
 ├── part1_lounge_eligibility/
-│ ├── lounge_eligibility_model.xlsx
-│ └── README.md
+│   ├── lounge_eligibility_model.xlsx
+│   └── README.md
 ├── part2_booking_prediction/
-│ ├── booking_prediction.ipynb
-│ ├── requirements.txt
-│ └── README.md
+│   ├── booking_prediction.ipynb
+│   ├── requirements.txt
+│   └── README.md
 └── README.md
+```
 
 > File/folder names can be adjusted to match your repo. The key idea is to keep Part 1 (Excel) and Part 2 (Notebook) separate.
